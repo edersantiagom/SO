@@ -1,4 +1,4 @@
-Reservación de Cine contenodirazada via Docker
+Reservación de Cine contenedorizada vía Docker
 
 Integrantes:
 Rosa Maria Perea Micolta
